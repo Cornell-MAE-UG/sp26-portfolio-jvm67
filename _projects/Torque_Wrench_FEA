@@ -1,7 +1,7 @@
 ---
 title: "Torque Wrench Design"
 description: "Mechanical design and finite element analysis of a torque wrench."
-image: /assets/images/torque-wrench.png
+image: /assets/images/maxstressfull.png
 permalink: /projects/torque-wrench/
 ---
 
@@ -37,7 +37,9 @@ I=(bh^3)/12=(0.50(0.45)^3)/12= 0.003796875 in^4
 
 MATLAB Results:
 
-[Insert image MATLAB.png]
+![Baseline MATLAB results]({{ '/assets/images/MATLAB.png' | relative_url }})
+
+*Figure 1: MATLAB results for the baseline design.*
 
 From the hand calculations and MATLAB results, the baseline design has a load point deflection of 0.421 in and a crack growth safety factor of 1.06, which are both below the requirements of 1.00 in and 2.00. The strength safety factor of 10.41 and fatigue safety factor of 4.22 both satisfy their minimum requirements of at least 2.00 and 1.50.
 
@@ -45,9 +47,17 @@ From the hand calculations and MATLAB results, the baseline design has a load po
 
 The baseline CAD model was imported into ANSYS and evaluated using a static structural analysis. A fixed support was applied to the upper 0.4 inches of the square drive, and a lateral force of 37.50 lbf was applied at the load point to create the 600 in-lbf rated torque.
 
-[Insert isometric stress]
-[Insert closeup stress]
-[inset deformation]
+![Baseline normal stress]({{ '/assets/images/baselinestress.png' | relative_url }})
+
+*Figure 2: Normal stress distribution of the baseline design.*
+
+![Baseline stress close-up]({{ '/assets/images/closeupstress.png' | relative_url }})
+
+*Figure 3: Stress concentration near the base of the square drive.*
+
+![Baseline deformation]({{ '/assets/images/baselinedeform.png' | relative_url }})
+
+*Figure 4: Total deformation of the baseline design.*
 
 FEA Results:
 Maximum normal stress:	130.770 ksi
@@ -66,7 +76,21 @@ The deflection at the load point from the FEM analysis was 0.466 in, compared to
 
 CAD Geometry:
 
-[Insert 4 images]
+![Isometric CAD view]({{ '/assets/images/Isometric.png' | relative_url }})
+
+*Figure 5: Isometric view of the improved torque wrench.*
+
+![Top CAD view]({{ '/assets/images/Topview.png' | relative_url }})
+
+*Figure 6: Top view showing the handle length and width.*
+
+![Side CAD view]({{ '/assets/images/Sideview.png' | relative_url }})
+
+*Figure 7: Side view showing the handle thickness and drive dimensions.*
+
+![Detailed head geometry]({{ '/assets/images/Closetop.png' | relative_url }})
+
+*Figure 8: Enlarged view of the head geometry and fillet radii.*
 
 
 Material:
@@ -87,17 +111,35 @@ W=ρLbh
 
 Loads and Boundary Conditions Applied:
 
-[Insert diagram]
+![Loads and boundary conditions]({{ '/assets/images/Boundaryconditions.png' | relative_url }})
+
+*Figure 9: Applied force and fixed support for the improved design.*
 
 A fixed support was applied to the upper 0.4 in of the square drive, leaving the lower 0.1 in unconstrained. A 25 lbf lateral force was applied to the end face of the handle in the +X direction.
 
 Contour Plot of Normal Stress from FEM:
 
-[Insert 3 images]
+![Full model normal stress]({{ '/assets/images/maxstressfull.png' | relative_url }})
+
+*Figure 10: Normal stress distribution throughout the improved design.*
+
+![Drive stress close-up]({{ '/assets/images/maxstressfullclose.png' | relative_url }})
+
+*Figure 11: Localized stress concentration near the square drive.*
+
+![Handle bending stress]({{ '/assets/images/maxstressbending.png' | relative_url }})
+
+*Figure 12: Normal bending stress distribution along the handle.*
 
 Results/Discussion:
 
-[Insert 2 images]
+![Handle bending stress close-up]({{ '/assets/images/maxstressbending%20close.png' | relative_url }})
+
+*Figure 13: Maximum bending stress near the head-to-handle transition.*
+
+![Improved design deformation]({{ '/assets/images/Deflection.png' | relative_url }})
+
+*Figure 14: Total deformation of the improved torque wrench.*
 
 The maximum normal stress throughout the entire FEM model was 74.164 ksi, which occurred near the square drive. The maximum normal bending stress along the handle was 43.201 ksi. The maximum bending stress along the handle was used to evaluate the mechanical design requirements instead of the localized peak stress near the square drive.
 
