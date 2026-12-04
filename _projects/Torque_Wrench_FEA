@@ -87,6 +87,9 @@ W=ρLbh
 
 Loads and Boundary Conditions Applied:
 
+[Insert diagram]
+
+A fixed support was applied to the upper 0.4 in of the square drive, leaving the lower 0.1 in unconstrained. A 25 lbf lateral force was applied to the end face of the handle in the +X direction.
 
 Contour Plot of Normal Stress from FEM:
 
