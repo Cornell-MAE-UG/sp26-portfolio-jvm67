@@ -47,7 +47,7 @@ From the hand calculations and MATLAB results, the baseline design has a load po
 
 The baseline CAD model was imported into ANSYS and evaluated using a static structural analysis. A fixed support was applied to the upper 0.4 inches of the square drive, and a lateral force of 37.50 lbf was applied at the load point to create the 600 in-lbf rated torque.
 
-![Baseline normal stress](sp26-portfolio-jvm67/assets/images/baselinestress.png)
+![Baseline normal stress](/sp26-portfolio-jvm67/assets/images/baselinestress.png)
 
 *Figure 2: Normal stress distribution of the baseline design.*
 
