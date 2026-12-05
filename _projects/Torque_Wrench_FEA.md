@@ -37,7 +37,7 @@ I=(bh^3)/12=(0.50(0.45)^3)/12= 0.003796875 in^4
 
 MATLAB Results:
 
-![Baseline MATLAB results]({{ '/sp26-portfolio-jvm67/assets/images/MATLAB.png' | relative_url }})
+![Baseline MATLAB results]({{ '/sp26-portfolio-jvm67/assets/images/Matlab1.png' | relative_url }})
 
 *Figure 1: MATLAB results for the baseline design.*
 
@@ -181,19 +181,19 @@ Overall, the estimated material cost is much lower since the price of AISI 4340 
 
 4) Reflection:
 
-1. What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?
+What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?
 
 When evaluating the design for manufacturing or selling, I would consider manufacturing costs and the amount of material waste produced to make the torque wrench. I would also consider factors for handling the wrench such as safety, the size of the wrench, and comfort when using it.
 
-2. What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?
+What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?
 
 To fully design and manufacture a torque wrench like this, I would need to learn more about the engineering standards, machining equipment, material processes, and tolerance analysis that come into consideration. I would also need to understand the tool and labor costs associated with manufacturing such a torque wrench.
 
-3. Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information?
+Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information?
 
 To acquire requisite knowledge and skills to get this information, I would consult with other engineers that have experience in manufacturing and designing similar products. I would also use technical papers, industry standards, and textbooks to find information. 
 
-4. As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?
+As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?
 
 Lifelong learning is essential for engineers because technology is changing constantly and it is important to think about how to implement new ideas or designs to develop new technology. I envision myself approaching continuous learning throughout my career by working hands-on, learning from more experienced engineers, and researching engineering methods.
 
