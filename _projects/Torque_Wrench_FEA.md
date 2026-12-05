@@ -25,7 +25,7 @@ Thickness (b):	0.50 in
 Young's modulus (E):	32 × 10⁶ psi
 Poisson's ratio (nu):	0.29
 
-Hand Calculations:	
+Hand Calculations:
 
 P=T/L=600/16= 37.50 lbf
 
