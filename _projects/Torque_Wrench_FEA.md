@@ -10,20 +10,30 @@ permalink: /projects/torque-wrench/
 The baseline torque wrench was modeled as a cantilever beam with a uniform rectangular cross section. The material properties and dimensions provided were used to calculate the maximum normal stress and deflection at the load.
 
 Requirements:
-Load Point Deflection: ≥ 1.00 in
-Strength safety factor: ≥ 2.00
-Crack growth safety factor: ≥ 2.00
-Fatigue safety factor: ≥ 1.5
+
+- Load Point Deflection: ≥ 1.00 in
+
+- Strength safety factor: ≥ 2.00
+
+- Crack growth safety factor: ≥ 2.00
+
+- Fatigue safety factor: ≥ 1.5
 
 Baseline Parameters:
-Parameter	Value
-Material:	M42 Steel
-Torque (T):	600 in-lbf
-Length (L):	16 in
-Width (h):	0.45 in
-Thickness (b):	0.50 in
-Young's modulus (E):	32 × 10⁶ psi
-Poisson's ratio (nu):	0.29
+
+- Material:	M42 Steel
+
+- Torque (T):	600 in-lbf
+
+- Length (L):	16 in
+
+- Width (h):	0.45 in
+
+- Thickness (b):	0.50 in
+
+- Young's modulus (E):	32 × 10⁶ psi
+
+- Poisson's ratio (nu):	0.29
 
 Hand Calculations:
 
@@ -71,9 +81,9 @@ The maximum normal stress occurs near the base of the square drive, and the maxi
 
 Analysis:
 
-The maximum normal stress from the FEM analysis was 130.77 ksi, compared to 35.56 ksi from the hand calculations. The FEM result was much higher due to the large stress concentration at the base of the square drive. The hand calculations assume a uniform rectangular cantilever beam and, unlike the FEM model, do not account for the drive geometry or localized stresses caused by the boundary conditions.
+The maximum normal stress from the FEM analysis was 130.77 ksi. The maximum normal stress was 35.56 ksi from the hand calculations. The FEM result was much higher due to the stress concentration at the base of the square drive. The hand calculations assume a uniform rectangular cantilever beam and, unlike the FEM model, do not account for the drive geometry or local stresses caused by the boundary conditions.
 
-The deflection at the load point from the FEM analysis was 0.466 in, compared to 0.421 in from the hand calculations. They differ due to the simplified geometry and boundary conditions assumed in the hand calculations. The analytical model assumes a perfectly fixed cantilever beam, but the FEM model takes the deformation of the unconstrained portion of the square drive into consideration.
+The deflection at the load point from the FEM analysis was 0.466 in, compared to 0.421 in from the hand calculations. They differ due to the simplified geometry and boundary conditions assumed in the hand calculations. The analytical model assumes a fixed cantilever beam, while the FEM model takes the deformation of the unconstrained portion of the square drive into consideration.
 
 3) My Design:
 
@@ -95,22 +105,27 @@ CAD Geometry:
 
 *Figure 8: Enlarged view of the head geometry and fillet radii.*
 
+The improved design has a handle length of 24 in, a width of 0.45 in, and a thickness of 0.475 in.
 
 Material:
 
 The material I selected for the improved design was AISI 4340 low alloy steel, oil quenched and tempered at 540°C. I selected this material because it has a higher fracture toughness and lower material cost than the M42 steel used in the baseline design. The material also has a slightly lower Young's modulus, which helps increase the deflection at the point load.
 
 Material Properties (Granta EduPack database):
-Young's modulus:	29.7–30.9 × 10⁶ psi
-Poisson's ratio:	0.285–0.295
-Yield strength:	140–173 ksi
-Ultimate tensile strength:	152–188 ksi
-Fracture toughness:	33.7–58.2 ksi√in
-Fatigue strength: (10⁵ cycles, R = −1)	75–111 ksi
-Density:	0.282–0.285 lb/in³
 
-W=ρLbh
+- Young's modulus:	29.7–30.9 × 10⁶ psi
 
+- Poisson's ratio:	0.285–0.295
+
+- Yield strength:	140–173 ksi
+
+- Ultimate tensile strength:	152–188 ksi
+
+- Fracture toughness:	33.7–58.2 ksi√in
+
+- Fatigue strength: (10⁵ cycles, R = −1)	75–111 ksi
+
+- Density:	0.282–0.285 lb/in³
 
 Loads and Boundary Conditions Applied:
 
@@ -118,7 +133,7 @@ Loads and Boundary Conditions Applied:
 
 *Figure 9: Applied force and fixed support for the improved design.*
 
-A fixed support was applied to the upper 0.4 in of the square drive, leaving the lower 0.1 in unconstrained. A 25 lbf lateral force was applied to the end face of the handle in the +X direction.
+A fixed support was applied to the upper 0.4 in of the square drive and the lower 0.1 in was left unconstrained. A 25 lbf lateral force was applied to the end face of the handle in the +X direction.
 
 Contour Plot of Normal Stress from FEM:
 
@@ -144,9 +159,9 @@ Results/Discussion:
 
 *Figure 14: Total deformation of the improved torque wrench.*
 
-The maximum normal stress throughout the entire FEM model was 74.164 ksi, which occurred near the square drive. The maximum normal bending stress along the handle was 43.201 ksi. The maximum bending stress along the handle was used to evaluate the mechanical design requirements instead of the localized peak stress near the square drive.
+The maximum normal stress throughout the entire FEM model was 74.164 ksi, which occurred near the square drive. The maximum normal bending stress along the handle was 43.201 ksi. The maximum bending stress along the handle was used to evaluate the mechanical design requirements instead of the local peak stress near the square drive.
 
-The analytical results obtained from MATLAB and the FEM results obtained from ANSYS are summarized below:
+The results from the MATLAB and FEM Analysis are below:
 
 MATLAB:
 
@@ -176,7 +191,7 @@ Crack growth safety factor:	2.10
 
 Fatigue safety factor: 1.74
 
-The maximum normal bending stress along the handle obtained from the FEM analysis was about 15.4% higher than the hand-calculated stress. This difference could be due to the simplified rectangular geometry assumed in the hand calculations, which does not account for the widened head, fillets or drive geometry. The FEM load-point deformation was about 1.9% higher than the analytical deflection.
+The maximum normal bending stress along the handle from the FEM analysis was about 15.4% higher than the stress calculated from the MATLAB model. This difference could be due to the simplified geometry assumed in the MATLAB calculations, which doesn't include the widened head, fillets or drive geometry. The FEM load-point deformation was about 1.9% higher than the deflection from the MATLAB model, indicating more consistent results between the two models.
 
 The improved design has a load-point deformation of 1.0534 in, which passes the minimum requirement of 1.00 in. The strength safety factor of 3.24, crack growth safety factor of 2.10 and fatigue safety factor of 1.74 also pass their minimum requirements of 2.00, 2.00 and 1.50. The improved design meets all design requirements under the simplified handle bending assessment used for this assignment.
 
@@ -185,27 +200,30 @@ Cost/Weight:
 The weight and material cost were estimated using the density and price found in the Granta EduPack. The high end of the range for density and material cost were used to get conservative estimates.
 
 W=ρLbh
+
 W=0.285(24)(0.475)(0.45) = 1.46lb
+
 Material cost per pound = 0.889
+
 Material cost = 1.46(0.889) = $1.30
 
-Overall, the estimated material cost is much lower since the price of AISI 4340 steel is lower compared to M42 steel. AISI 4340 is recyclable and has a machining speed of 42 sfm, making it suitable for manufacturing. It also has acceptable resistance to fresh water corrosion.
+Overall, the estimated material cost is much lower since the price of AISI 4340 steel is lower compared to M42 steel. AISI 4340 is recyclable, has a machining speed of 42 sfm, and has acceptable resistance to fresh water corrosion.
 
 4) Reflection:
 
-What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?
+- What other environmental, economic, safety or aesthetic factors would you consider in a design that you were going to manufacture and sell?
 
 When evaluating the design for manufacturing or selling, I would consider manufacturing costs and the amount of material waste produced to make the torque wrench. I would also consider factors for handling the wrench such as safety, the size of the wrench, and comfort when using it.
 
-What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?
+- What additional information, knowledge and skills would you need to acquire to fully design, cost and manufacture such a torque wrench?
 
 To fully design and manufacture a torque wrench like this, I would need to learn more about the engineering standards, machining equipment, material processes, and tolerance analysis that come into consideration. I would also need to understand the tool and labor costs associated with manufacturing such a torque wrench.
 
-Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information?
+- Beyond Google searching and AI queries, and if your job depended on it, how would you go about acquiring the requisite knowledge and skills and where might you find needed information?
 
 To acquire requisite knowledge and skills to get this information, I would consult with other engineers that have experience in manufacturing and designing similar products. I would also use technical papers, industry standards, and textbooks to find information. 
 
-As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?
+- As you consider the above questions, why do you think that lifelong learning is essential for engineers? How do you envision yourself approaching continuous learning throughout your career?
 
 Lifelong learning is essential for engineers because technology is changing constantly and it is important to think about how to implement new ideas or designs to develop new technology. I envision myself approaching continuous learning throughout my career by working hands-on, learning from more experienced engineers, and researching engineering methods.
 
