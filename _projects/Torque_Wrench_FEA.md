@@ -149,19 +149,31 @@ The maximum normal stress throughout the entire FEM model was 74.164 ksi, which 
 The analytical results obtained from MATLAB and the FEM results obtained from ANSYS are summarized below:
 
 MATLAB:
+
 Maximum normal stress anywhere: 37.43 ksi
+
 Maximum handle bending stress: 37.43 ksi
+
 Load-point deflection: 1.034 in	
+
 Strength safety factor: 3.74
+
 Crack growth safety factor: 2.43	
+
 Fatigue safety factor: 2.00	
 
 FEM:
+
 Maximum normal stress anywhere: 74.164 ksi
+
 Maximum handle bending stress: 43.201 ksi
+
 Load-point deflection: 1.0534 in
+
 Strength safety factor: 3.24
+
 Crack growth safety factor:	2.10
+
 Fatigue safety factor: 1.74
 
 The maximum normal bending stress along the handle obtained from the FEM analysis was about 15.4% higher than the hand-calculated stress. This difference could be due to the simplified rectangular geometry assumed in the hand calculations, which does not account for the widened head, fillets or drive geometry. The FEM load-point deformation was about 1.9% higher than the analytical deflection.
