@@ -37,7 +37,7 @@ I=(bh^3)/12=(0.50(0.45)^3)/12= 0.003796875 in^4
 
 MATLAB Results:
 
-![Baseline MATLAB results]({{ '/sp26-portfolio-jvm67/assets/images/Matlab1.png' | relative_url }})
+![Baseline MATLAB results](/sp26-portfolio-jvm67/assets/images/Matlab1.png)
 
 *Figure 1: MATLAB results for the baseline design.*
 
@@ -47,15 +47,15 @@ From the hand calculations and MATLAB results, the baseline design has a load po
 
 The baseline CAD model was imported into ANSYS and evaluated using a static structural analysis. A fixed support was applied to the upper 0.4 inches of the square drive, and a lateral force of 37.50 lbf was applied at the load point to create the 600 in-lbf rated torque.
 
-![Baseline normal stress]({{ '/sp26-portfolio-jvm67/assets/images/baselinestress.png' | relative_url }})
+![Baseline normal stress](sp26-portfolio-jvm67/assets/images/baselinestress.png)
 
 *Figure 2: Normal stress distribution of the baseline design.*
 
-![Baseline stress close-up]({{ '/sp26-portfolio-jvm67/assets/images/closeupstress.png' | relative_url }})
+![Baseline stress close-up](/sp26-portfolio-jvm67/assets/images/closeupstress.png)
 
 *Figure 3: Stress concentration near the base of the square drive.*
 
-![Baseline deformation]({{ '/sp26-portfolio-jvm67/assets/images/baselinedeform.png' | relative_url }})
+![Baseline deformation](/sp26-portfolio-jvm67/assets/images/baselinedeform.png)
 
 *Figure 4: Total deformation of the baseline design.*
 
@@ -79,19 +79,19 @@ The deflection at the load point from the FEM analysis was 0.466 in, compared to
 
 CAD Geometry:
 
-![Isometric CAD view]({{ '/sp26-portfolio-jvm67/assets/images/Isometric.png' | relative_url }})
+![Isometric CAD view](/sp26-portfolio-jvm67/assets/images/Isometric.png)
 
 *Figure 5: Isometric view of the improved torque wrench.*
 
-![Top CAD view]({{ '/sp26-portfolio-jvm67/assets/images/Topview.png' | relative_url }})
+![Top CAD view](/sp26-portfolio-jvm67/assets/images/Topview.png)
 
 *Figure 6: Top view showing the handle length and width.*
 
-![Side CAD view]({{ '/sp26-portfolio-jvm67/assets/images/Sideview.png' | relative_url }})
+![Side CAD view](/sp26-portfolio-jvm67/assets/images/Sideview.png)
 
 *Figure 7: Side view showing the handle thickness and drive dimensions.*
 
-![Detailed head geometry]({{ '/sp26-portfolio-jvm67/assets/images/Closetop.png' | relative_url }})
+![Detailed head geometry](/sp26-portfolio-jvm67/assets/images/Closetop.png)
 
 *Figure 8: Enlarged view of the head geometry and fillet radii.*
 
@@ -114,7 +114,7 @@ W=ρLbh
 
 Loads and Boundary Conditions Applied:
 
-![Loads and boundary conditions]({{ '/sp26-portfolio-jvm67/assets/images/Boundaryconditions.png' | relative_url }})
+![Loads and boundary conditions](/sp26-portfolio-jvm67/assets/images/Boundaryconditions.png)
 
 *Figure 9: Applied force and fixed support for the improved design.*
 
@@ -122,25 +122,25 @@ A fixed support was applied to the upper 0.4 in of the square drive, leaving the
 
 Contour Plot of Normal Stress from FEM:
 
-![Full model normal stress]({{ '/sp26-portfolio-jvm67/assets/images/maxstressfull.png' | relative_url }})
+![Full model normal stress](/sp26-portfolio-jvm67/assets/images/maxstressfull.png)
 
 *Figure 10: Normal stress distribution throughout the improved design.*
 
-![Drive stress close-up]({{ '/sp26-portfolio-jvm67/assets/images/maxstressfullclose.png' | relative_url }})
+![Drive stress close-up](/sp26-portfolio-jvm67/assets/images/maxstressfullclose.png)
 
 *Figure 11: Localized stress concentration near the square drive.*
 
-![Handle bending stress]({{ '/sp26-portfolio-jvm67/assets/images/maxstressbending.png' | relative_url }})
+![Handle bending stress](/sp26-portfolio-jvm67/assets/images/maxstressbending.png)
 
 *Figure 12: Normal bending stress distribution along the handle.*
 
 Results/Discussion:
 
-![Handle bending stress close-up]({{ '/sp26-portfolio-jvm67/assets/images/maxstressbending%20close.png' | relative_url }})
+![Handle bending stress close-up](/sp26-portfolio-jvm67/assets/images/maxstressbending%20close.png)
 
 *Figure 13: Maximum bending stress near the head-to-handle transition.*
 
-![Improved design deformation]({{ '/sp26-portfolio-jvm67/assets/images/Deflection.png' | relative_url }})
+![Improved design deformation](/sp26-portfolio-jvm67/assets/images/Deflection.png)
 
 *Figure 14: Total deformation of the improved torque wrench.*
 
