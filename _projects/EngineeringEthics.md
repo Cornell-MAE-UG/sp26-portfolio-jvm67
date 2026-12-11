@@ -1,3 +1,9 @@
+---
+title: "Engineering Ethics: Regulation and Safety in the Boeing 737 MAX"
+layout: single
+permalink: /projects/EngineeringEthics/
+---
+
 Engineering Ethics: Regulation and Safety in the Boeing 737 MAX
 
 
