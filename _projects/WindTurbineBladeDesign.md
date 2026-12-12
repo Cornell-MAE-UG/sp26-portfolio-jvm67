@@ -1,10 +1,10 @@
 ---
-title: "Wind Turbine Blade Design and Testing"
+title: "Wind Turbine Blade Design Project"
 collection: projects
 permalink: /projects/WindTurbineBladeDesign/
 ---
 
-**MAE 4272 – Fluids and Heat Transfer Laboratory | Fall 2026**
+**MAE 4272 Wind Turbine Blade Design Project**
 
 ## Project Overview
 
