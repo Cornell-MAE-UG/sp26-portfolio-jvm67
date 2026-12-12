@@ -15,7 +15,7 @@ The objective of this project was to develop and experimentally test a wind turb
 Based on experimental results from previous labs, we selected a NACA 4412 airfoil and included taper, twist, and camber into our blade design. The pitch angle was calculated along the span of the blade to maintain an angle of attack of about 8 degrees, which we determined the airfoil would have a high lift to drag ratio. We evaluated our design using torque and bending stress calculations to make sure the design was within the material and equipment constraints and developed a CAD model of the blade. The final blades had a span of 6 inches and were 3D printed using Accura 25.
 
 <p align="center">
-  <img src="{{ site.baseurl }}/assets/images/Cadtwist.webp" width="75%" alt="CAD model showing the twist of the wind turbine blade">
+  <img src="{{ site.baseurl }}/assets/images/Cadtwist.png" width="75%" alt="CAD model showing the twist of the wind turbine blade">
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@ We tested our blades in a wind tunnel at wind speeds of 3, 4, and 5 m/s by varyi
 </p>
 
 <p align="center">
-  <img src="{{ site.baseurl }}/assets/images/powerresults.webp" width="90%" alt="Experimental power curves at wind speeds of 3, 4, and 5 meters per second">
+  <img src="{{ site.baseurl }}/assets/images/powerresults.png" width="90%" alt="Experimental power curves at wind speeds of 3, 4, and 5 meters per second">
 </p>
 
 <p align="center">
