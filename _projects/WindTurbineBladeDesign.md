@@ -22,7 +22,7 @@ Based on experimental results from previous labs, we selected a NACA 4412 airfoi
   <em>Figure 1. CAD model of the tapered and twisted blade geometry.</em>
 </p>
 
-## Experimental Testing and Results
+## Testing Summary
 
 We tested our blades in a wind tunnel at wind speeds of 3, 4, and 5 m/s by varying the load applied by a magnetic particle brake and collecting data using LabVIEW. We used the torque and rotational speed measurements to generate power curves and evaluate the performance of our design. The turbine generated the most power at 5 m/s, but peak power occurred slightly below our intended rotational speed at about 1600 rpm. During testing, we also encountered issues with rapid acceleration due to the low rotational inertia of the blades, which led us to adjust our experimental procedure slightly.
 
